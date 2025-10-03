@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="bs">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Alfa Romeo Klub Zenica</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <img src="alfa-logo.png" alt="Alfa Romeo Logo" class="logo">
+        <h1>Alfa Romeo Klub Zenica</h1>
+        <nav>
+            <ul>
+                <li><a href="#pocetna">Početna</a></li>
+                <li><a href="#o-klubu">O klubu</a></li>
+                <li><a href="#galerija">Galerija</a></li>
+                <li><a href="#kontakt">Kontakt</a></li>
+            </ul>
+        </nav>
+    </header>
+    <main>
+        <section id="pocetna" class="hero">
+            <h2>Dobrodošli!</h2>
+            <p>Zvanična stranica Alfa Romeo Kluba Zenica. Ljubitelji automobila, druženja, vožnje i tradicije.</p>
+        </section>
+        <section id="o-klubu">
+            <h2>O klubu</h2>
+            <p>Alfa Romeo Klub Zenica okuplja zaljubljenike u italijanske automobile, posebno marke Alfa Romeo. Organizujemo druženja, izlete, zajedničke vožnje i razne događaje kroz godinu. Pridruži nam se i postani dio naše zajednice!</p>
+        </section>
+        <section id="galerija">
+            <h2>Galerija</h2>
+            <div class="gallery">
+                <img src="https://placehold.co/300x200?text=Alfa+1" alt="Alfa 1">
+                <img src="https://placehold.co/300x200?text=Alfa+2" alt="Alfa 2">
+                <img src="https://placehold.co/300x200?text=Alfa+3" alt="Alfa 3">
+            </div>
+        </section>
+        <section id="kontakt">
+            <h2>Kontakt</h2>
+            <form id="contact-form">
+                <label for="ime">Ime:</label>
+                <input type="text" id="ime" name="ime" required>
+                <label for="email">Email:</label>
+                <input type="email" id="email" name="email" required>
+                <label for="poruka">Poruka:</label>
+                <textarea id="poruka" name="poruka" rows="4" required></textarea>
+                <button type="submit">Pošalji</button>
+            </form>
+            <div id="form-message"></div>
+        </section>
+    </main>
+    <footer>
+        <p>&copy; 2025 Alfa Romeo Klub Zenica. Sva prava zadržana.</p>
+    </footer>
+    <script src="script.js"></script>
+</body>
+</html>
